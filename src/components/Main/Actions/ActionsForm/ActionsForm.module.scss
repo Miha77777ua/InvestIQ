@@ -1,0 +1,116 @@
+@import "../../../../scss/abstracts/variables.scss";
+@import "../../../../scss/abstracts/mixins.scss";
+
+.actions {
+  &__form {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    margin-top: 20px;
+
+    @include desc {
+      margin-top: 0;
+    }
+  }
+
+  &__buttons {
+    display: flex;
+    gap: 15px;
+    margin-left: 27px;
+    margin-top: 10px;
+
+    @include desc {
+      margin-top: 0;
+    }
+  }
+
+  &__btn {
+    padding: 15px 30px;
+    border: 2px solid $shaded-bg-color;
+    background-color: transparent;
+    border-radius: 16px;
+    font-weight: 700;
+    line-height: 100%;
+    letter-spacing: 2%;
+    text-align: center;
+    vertical-align: middle;
+    text-transform: uppercase;
+
+    &#submit {
+      padding: 15px 40px;
+      color: white;
+      background-color: $active-color;
+      border: none;
+    }
+  }
+
+  &__input {
+    padding: 15px 20px;
+    border: 2px solid $shaded-bg-color;
+    line-height: 100%;
+    letter-spacing: 2%;
+    vertical-align: middle;
+    width: 150px;
+    color: $form-color;
+
+    &#desc {
+      border-top-left-radius: 16px;
+    }
+
+    &#amount {
+      border-top-right-radius: 16px;
+      border-bottom-right-radius: 16px;
+    }
+
+    &::placeholder {
+      color: currentColor;
+    }
+  }
+
+  &__select {
+    background-color: transparent;
+    border: 2px solid $shaded-bg-color;
+    border-left: none;
+    border-right: none;
+    color: $form-color;
+    line-height: 100%;
+    letter-spacing: 2%;
+    vertical-align: middle;
+    font-family: Roboto;
+    font-size: 12px;
+    font-weight: 400;
+    padding: 15px 10px;
+    width: 160px;
+
+    & option {
+      background-color: $shaded-bg-color !important;
+      color: $form-color !important;
+    }
+  }
+
+  &__top {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+
+    @include desc {
+      justify-content: space-between;
+    }
+  }
+
+  &__date {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+  }
+
+  &__desc-date {
+    font-size: 13px;
+    font-weight: 900;
+    line-height: 100%;
+    letter-spacing: 4%;
+    vertical-align: middle;
+    text-transform: uppercase;
+    color: $shaded-text-color;
+  }
+}

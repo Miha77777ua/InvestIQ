@@ -1,0 +1,26 @@
+@import "../../../scss/abstracts/variables.scss";
+
+.month {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 13px;
+
+  &__desc {
+    color: $shaded-text-color;
+    line-height: 100%;
+    letter-spacing: 4%;
+    text-align: center;
+  }
+
+  &__select {
+    font-family: Roboto;
+    font-size: 14px;
+    font-weight: 700;
+    background-color: transparent;
+    outline: none;
+    border: 2px solid $active-color;
+    padding: 10px 15px;
+    border-radius: 16px;
+  }
+}

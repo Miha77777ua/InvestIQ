@@ -1,0 +1,14 @@
+@import "../../scss/abstracts/mixins.scss";
+
+.container {
+  max-width: 282px;
+  margin: 0 auto;
+
+  @include tab {
+    max-width: 665px;
+  }
+
+  @include desc {
+    max-width: 1060px;
+  }
+}

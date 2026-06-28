@@ -1,0 +1,43 @@
+@import "../../../../scss/abstracts/variables.scss";
+@import "../../../../scss/abstracts/mixins.scss";
+
+.switcher {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  display: flex;
+  width: 100%;
+
+  @include tab {
+    position: static;
+  }
+
+  &__btn {
+    font-weight: 700;
+    line-height: 100%;
+    padding: 30px 50px;
+    letter-spacing: 2%;
+    text-align: center;
+    vertical-align: middle;
+    text-transform: uppercase;
+    background-color: #FAFBFD;
+    width: 50%;
+
+    @include tab {
+      width: auto;
+      padding: 15px 30px;
+      border-top-left-radius: 30px;
+      border-top-right-radius: 30px;
+    }
+
+    &.active {
+      background-color: $active-color;
+      color: #FEFEFE;
+
+      @include tab {
+        background-color: #FEFEFE;
+        color: $active-color;
+      }
+    }
+  }
+}

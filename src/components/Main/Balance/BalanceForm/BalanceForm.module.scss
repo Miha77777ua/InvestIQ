@@ -1,0 +1,74 @@
+@import "../../../../scss/abstracts/variables.scss";
+@import "../../../../scss/abstracts/mixins.scss";
+
+.balance {
+  &__form {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+    flex-direction: column;
+
+    @include tab {
+      gap: 20px;
+      flex-direction: row;
+    }
+  }
+
+  &__actions {
+    display: flex;
+    align-items: center;
+
+    @include tab {
+      gap: 20px;
+    }
+  }
+
+  &__input {
+    background-color: transparent;
+    border-top-left-radius: 16px;
+    border-bottom-left-radius: 16px;
+    border: 2px solid white;
+    text-align: right;
+    padding: 12px 20px;
+    font-weight: 700;
+    line-height: 100%;
+    letter-spacing: 2%;
+    text-align: right;
+    vertical-align: middle;
+    text-transform: uppercase;
+    color: black;
+    width: 125px;
+
+    @include tab {
+      border-radius: 16px;
+    }
+  }
+
+  &__label {
+    font-weight: 500;
+    line-height: 100%;
+    color: $shaded-text-color;
+    margin: 0;
+  }
+
+  &__submit {
+    font-family: inherit;
+    background-color: transparent;
+    color: $shaded-text-color;
+    border-top-right-radius: 16px;
+    border-bottom-right-radius: 16px;
+    border: 2px solid white;
+    padding: 12px 10px;
+    width: 125px;
+    transition: all 0.2s;
+
+    @include tab {
+      border-radius: 16px;
+    }
+
+    &:hover {
+      background-color: $active-color;
+      color: white;
+    }
+  }
+}

@@ -1,0 +1,69 @@
+@import "../../../scss/abstracts/variables.scss";
+@import "../../../scss/abstracts/mixins.scss";
+
+.login {
+  &__form {
+    display: flex;
+    justify-content: center;
+    padding: 30px 30px;
+    flex-direction: column;
+    background-color: white;
+    box-shadow: 5px 10px 20px $shadow-color;
+    border-radius: 30px;
+    gap: 30px;
+
+    @include tab {
+      padding: 53px 85px;
+    }
+  }
+
+  &__label {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    line-height: 100%;
+    letter-spacing: 4%;
+  }
+
+  &__input {
+    background-color: $shaded-bg-color;
+    border-radius: 30px;
+    padding: 17px 20px;
+
+    &::placeholder {
+      color: #A6ABB9;
+    }
+  }
+
+  &__btns {
+    display: flex;
+    gap: 15px;
+    justify-content: center;
+  }
+
+  &__logbtn,
+  &__regbtn {
+    border-radius: 16px;
+    font-weight: 700;
+    line-height: 100%;
+    letter-spacing: 2%;
+    text-align: center;
+    vertical-align: middle;
+    text-transform: uppercase;
+    font-family: inherit;
+  }
+
+  &__logbtn {
+    padding: 12px 34px;
+    color: white;
+    background-color: $active-color;
+    box-shadow: 1px 3px 5px #FF6B0859;
+  }
+
+  &__regbtn {
+    padding: 12px 15px;
+    color: $shaded-text-color;
+    box-shadow: 1px 3px 5px $shadow-color;
+    background-color: $shaded-bg-color;
+  }
+}

@@ -1,0 +1,16 @@
+@import "../../scss/abstracts/mixins.scss";
+
+.balance {
+  &__row {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 40px;
+    align-items: center;
+    flex-direction: column-reverse;
+    gap: 20px;
+
+    @include tab {
+      flex-direction: row;
+    }
+  }
+}

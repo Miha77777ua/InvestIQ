@@ -1,0 +1,14 @@
+@import "../../../scss/abstracts/variables.scss";
+
+.actions {
+  background-color: white;
+  box-shadow: 0 10px 60px $shadow-color;
+  border-radius: 30px;
+  border-top-left-radius: 0px;
+  padding: 30px 20px;
+
+  &__wrap {
+    padding-top: 50px;
+    padding-bottom: 60px;
+  }
+}

@@ -1,0 +1,72 @@
+@import "../../scss/abstracts/variables.scss";
+@import "../../scss/abstracts/mixins.scss";
+
+.header {
+  background-color: white;
+
+  &__wrap {
+    display: flex;
+    padding: 12px 19px;
+    justify-content: space-between;
+
+    @include tab {
+      padding: 12px 26px;
+    }
+  }
+
+  &__profile {
+    display: flex;
+  }
+
+  &__logo {
+    display: flex;
+    align-items: center;
+    color: inherit;
+  }
+
+  &__desc {
+    position: relative;
+    right: 16px;
+    top: 3px;
+    font-weight: 800;
+    font-style: 16px;
+  }
+}
+
+.profile {
+
+  &__right,
+  &__left {
+    display: flex;
+    align-items: center;
+  }
+
+  &__right {
+    padding-left: 7px;
+
+    @include tab {
+      padding-left: 20px;
+    }
+  }
+
+  &__left {
+    padding-right: 7px;
+
+    @include tab {
+      padding-right: 20px;
+      border-right: 1px solid #E0E5EB;
+    }
+  }
+
+  &__email,
+  &__logout {
+    color: $shaded-text-color;
+    font-size: 12px;
+  }
+
+  &__logout {
+    font-family: inherit;
+    background-color: transparent;
+    text-decoration: underline;
+  }
+}

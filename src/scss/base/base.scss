@@ -1,0 +1,40 @@
+@import "../abstracts/variables.scss";
+@import "../abstracts/mixins.scss";
+
+#root,
+body,
+main,
+html {
+  height: 97%;
+}
+
+body {
+  font-family: Roboto;
+  font-style: 12px;
+  font-weight: 400;
+  margin: 0;
+  position: relative;
+}
+
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0 0 auto 0;
+
+  height: 60%;
+
+  // @include tab {
+  //   height: 583px;
+  // }
+
+  border-bottom-left-radius: 60px;
+
+  z-index: -1;
+}
+
+body::before {
+  background-color: $top-bg-color;
+  background-repeat: no-repeat, no-repeat;
+  background-size: 100%, 100%;
+  background-position: top, top;
+}

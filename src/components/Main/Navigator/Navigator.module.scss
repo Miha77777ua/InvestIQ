@@ -1,0 +1,15 @@
+@import "../../../scss/abstracts/variables.scss";
+
+.navigator {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  background-color: transparent;
+
+  &__text {
+    color: $shaded-text-color;
+    line-height: 100%;
+    letter-spacing: 4%;
+    text-align: right;
+  }
+}

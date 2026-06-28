@@ -1,0 +1,89 @@
+@import "../../../../../scss/abstracts/variables.scss";
+@import "../../../../../scss/abstracts/mixins.scss";
+
+.table {
+  border-collapse: collapse;
+  height: 514px;
+  width: 600px;
+
+  &__remove {
+    background-color: transparent;
+  }
+
+  &__wrap {
+    border-top-left-radius: 16px;
+    border-top-right-radius: 16px;
+    overflow-x: hidden;
+    overflow-y: auto;
+    width: fit-content;
+    height: 514px;
+    width: 600px;
+  }
+
+  &__head {
+    background-color: $shaded-bg-color;
+  }
+
+  &__header {
+    padding: 20px;
+    border: none;
+    border: 2px solid $shaded-bg-color;
+  }
+
+  &__body {
+    border: 2px solid $shaded-bg-color;
+    padding: 15px 20px;
+
+    &.exp {
+      color: red;
+    }
+
+    &.inc {
+      color: green;
+    }
+  }
+}
+
+.wrapper {
+  display: flex;
+  margin-top: 59px;
+  justify-content: space-between;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+
+  @include desc {
+    flex-direction: row;
+    gap: 0;
+    align-items: flex-start;
+  }
+}
+
+.total {
+  width: 230px;
+  max-height: 514px;
+  overflow-y: auto;
+  border-radius: 30px;
+  background-color: $shaded-bg-color;
+  height: fit-content;
+
+  &__title {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 15px 0;
+    height: 89px;
+  }
+
+  &__item {
+    display: flex;
+    padding: 20px 25px;
+    justify-content: space-between;
+    border-top: 2px solid white;
+    color: $shaded-text-color;
+    line-height: 100%;
+    letter-spacing: 4%;
+    vertical-align: middle;
+    text-transform: uppercase;
+  }
+}

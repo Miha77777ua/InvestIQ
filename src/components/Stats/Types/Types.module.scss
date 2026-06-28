@@ -28,7 +28,7 @@
   &__item {
     flex-basis: calc((100% - 36px) / 2);
 
-    @include desc {
+    @include tab {
       flex-basis: calc((100% - 60px) / 6);
     }
   }

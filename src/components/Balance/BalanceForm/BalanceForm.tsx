@@ -1,10 +1,10 @@
 import React, { useEffect } from "react";
-import { useAuthStore } from "../../../../store/useAuthStore"
+import { useAuthStore } from "../../../store/useAuthStore"
 import style from "./BalanceForm.module.scss"
 import { toast } from "react-toastify";
-import { useExpenseStore } from "../../../../store/useExpensesStore";
-import { useIncomeStore } from "../../../../store/useIncomesStore";
-import { useValStore } from "../../../../store/useValStore";
+import { useExpenseStore } from "../../../store/useExpensesStore";
+import { useIncomeStore } from "../../../store/useIncomesStore";
+import { useValStore } from "../../../store/useValStore";
 
 interface FormElements extends HTMLFormControlsCollection {
   balance: HTMLInputElement,
